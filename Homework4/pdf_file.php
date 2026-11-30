@@ -1,7 +1,6 @@
 <?php
 include "db.php";
 require "vendor/autoload.php";
-require "tcpdf/tcpdf.php";
 $result = $conn->query("select * from Employee_detail");
 $pdf = new TCPDF();
 $pdf->AddPage();

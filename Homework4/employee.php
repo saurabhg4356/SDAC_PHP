@@ -160,6 +160,7 @@
                      <button
                         type="button"
                         class="btn btn-primary"
+                        onclick="window.location.href='pdf_file.php'"
                     >
                         PDF
                     </button>
