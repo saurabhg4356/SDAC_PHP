@@ -71,7 +71,7 @@ if(isset($_GET["id"])){
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
-                            value=<?=$row["project_name"]?>
+                            value="<?=$row["project_name"]?>"
                         />
                        
                     </div>
@@ -84,7 +84,7 @@ if(isset($_GET["id"])){
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
-                            value=<?=$row["project_description"]?>
+                            value="<?=$row["project_description"]?>"
                         />
                         
                     </div>
@@ -94,7 +94,7 @@ if(isset($_GET["id"])){
                             class="form-select form-select-lg"
                             name="status"
                             id=""
-                            value=<?=$row["status"]?>
+                            value="<?=$row["status"]?>"
                         >
                             <option selected >Select one</option>
                             <option value="pending">pending</option>
@@ -111,7 +111,7 @@ if(isset($_GET["id"])){
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
-                            value=<?=$row["start_date"]?>
+                            value="<?=$row["start_date"]?>"
                         />
                         
                     </div>
